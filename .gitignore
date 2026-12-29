@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# dados e saídas de treino
+mnist-from-scratch/train.csv
+resenhanet/dataset_resenha/
+resenhanet/dataset_resenha.zip
+resenhanet/dataset_raw/
+resenhanet/resultados_degradacao.csv
+resenhanet/saida/
