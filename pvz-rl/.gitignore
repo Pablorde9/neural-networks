@@ -1,0 +1,6 @@
+rl/logs/*/ckpt*
+rl/logs/*/melhor.pt
+rl/diag/dados/*.npz
+desafio3/dados/*.npz
+desafio3/logs/
+desafio3/pesos/
